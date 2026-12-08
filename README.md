@@ -34,7 +34,7 @@ NexaPOS manages products, customers, sales, purchases and reports. All data is s
 
 ## Getting Started
 
-1. Copy the `nexapos` PHP folder into `C:\xampp\htdocs\` and start Apache. The PHP folder is submitted separately from this repository.
+1. Copy the `nexapos` PHP folder into `C:\xampp\htdocs\` and start Apache.
 2. Open the project in Android Studio and let Gradle sync.
 3. In `app/src/main/res/values/strings.xml`, set `api_base_url`:
    - Emulator: `http://10.0.2.2/nexapos/`
