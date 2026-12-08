@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/main" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/nexa_background">
+    <LinearLayout android:id="@+id/screenHeader" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentTop="true" android:orientation="vertical">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingStart="@dimen/space_page" android:paddingEnd="@dimen/space_page" android:paddingTop="@dimen/space_xl" android:paddingBottom="@dimen/space_sm">
+            <View android:layout_width="@dimen/space_3xl" android:layout_height="@dimen/line_height" android:background="@color/nexa_copper" android:layout_marginBottom="@dimen/space_sm"/>
+            <TextView android:text="@string/section_checkout" style="@style/Text.Nexa.Eyebrow" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+            <TextView android:text="@string/sale_title" style="@style/Text.Nexa.Title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/space_xs"/>
+            <TextView android:text="@string/sale_subtitle" style="@style/Text.Nexa.Body" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/space_xs"/>
+        </LinearLayout>
+    </LinearLayout>
+    <RelativeLayout android:id="@+id/bottomPanel" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" android:background="@drawable/bg_sheet" android:padding="@dimen/space_lg" android:elevation="@dimen/space_sm">
+        <TextView android:text="@string/label_recent_total" style="@style/Text.Nexa.Eyebrow" android:id="@+id/tvTotalCaption" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentTop="true"/>
+        <TextView android:id="@+id/tvSaleTotal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/tvTotalCaption" android:layout_marginTop="@dimen/space_xs" android:textColor="@color/nexa_primary" android:textSize="@dimen/font_total" android:textStyle="bold" android:contentDescription="@string/label_total"/>
+        <Button android:id="@+id/btnCompleteSale" style="@style/Widget.Nexa.Action" android:layout_width="match_parent" android:layout_below="@id/tvSaleTotal" android:layout_marginTop="@dimen/space_sm" android:text="@string/button_complete_sale"/>
+    </RelativeLayout>
+    <ScrollView android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/screenHeader" android:layout_above="@id/bottomPanel" android:fillViewport="false">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="@dimen/space_page">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@drawable/bg_card" android:padding="@dimen/space_lg">
+                <TextView android:text="@string/form_section" style="@style/Text.Nexa.Eyebrow" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                <TextView android:text="@string/form_select_product" style="@style/Text.Nexa.Field" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/space_md"/>
+                <Spinner android:id="@+id/spSaleProduct" android:layout_width="match_parent" android:layout_height="@dimen/input_height" style="@style/Widget.Nexa.Spinner"/>
+                <TextView android:text="@string/form_unit_price" style="@style/Text.Nexa.Field" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/space_md"/>
+                <TextView android:id="@+id/tvSalePrice" android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="@dimen/space_md" android:background="@drawable/bg_soft" android:textColor="@color/nexa_primary" android:textSize="@dimen/font_body"/>
+                <TextView android:text="@string/form_quantity" style="@style/Text.Nexa.Field" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/space_md"/>
+                <EditText android:id="@+id/etSaleQuantity" style="@style/Widget.Nexa.Edit" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/hint_quantity" android:inputType="number" android:singleLine="true"/>
+                <TextView android:text="@string/form_customer" style="@style/Text.Nexa.Field" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/space_md"/>
+                <Button android:id="@+id/btnSelectCustomer" style="@style/Widget.Nexa.Secondary" android:layout_width="match_parent" android:text="@string/button_select_customer"/>
+                <TextView android:id="@+id/tvSelectedCustomer" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/space_xs" android:text="@string/no_customer_selected" android:textColor="@color/nexa_text_secondary" android:textSize="@dimen/font_small"/>
+                <TextView android:text="@string/form_payment" style="@style/Text.Nexa.Field" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/space_md"/>
+                <RadioGroup android:id="@+id/rgPaymentMethod" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                    <RadioButton android:id="@+id/rbCash" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/payment_cash" android:checked="true" android:buttonTint="@color/nexa_accent"/>
+                    <RadioButton android:id="@+id/rbCard" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/space_sm" android:text="@string/payment_card" android:buttonTint="@color/nexa_accent"/>
+                    <RadioButton android:id="@+id/rbCredit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/space_sm" android:text="@string/payment_credit" android:buttonTint="@color/nexa_accent"/>
+                </RadioGroup>
+                <TextView android:text="@string/form_discount" style="@style/Text.Nexa.Field" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/space_md"/>
+                <TextView android:id="@+id/tvDiscount" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/nexa_accent" android:textSize="@dimen/font_body"/>
+                <SeekBar android:id="@+id/sbDiscount" android:layout_width="match_parent" android:layout_height="wrap_content" android:max="50" android:progress="0" android:progressTint="@color/nexa_accent" android:thumbTint="@color/nexa_accent"/>
+                <TextView android:text="@string/form_guide_sale" style="@style/Text.Nexa.Body" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+            </LinearLayout>
+            <Button android:id="@+id/btnBack" style="@style/Widget.Nexa.Secondary" android:layout_width="match_parent" android:text="@string/button_back" android:layout_marginTop="@dimen/space_sm"/>
+        </LinearLayout>
+    </ScrollView>
+</RelativeLayout>

@@ -1,0 +1,138 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<resources>
+    <string name="app_name">Nexa POS</string>
+    <string name="api_base_url" translatable="false">http://192.168.100.12/nexapos/</string>
+    <string name="hint_search">Search products by name or category</string>
+    <string name="receipt_title">Receipt</string>
+    <string name="receipt_body">Product: %1$s\nCustomer: %2$s\nQuantity: %3$d\nUnit price: %4$s\nDiscount: %5$d%%\nPayment: %6$s\n\nTOTAL: %7$s</string>
+    <string name="receipt_ok">Done</string>
+    <string name="error_server">Cannot connect to server</string>
+    <string name="error_bad_response">Unexpected reply from server</string>
+    <string name="brand_name">Nexa POS</string>
+    <string name="brand_eyebrow">THE RETAIL DESK  /  2026</string>
+    <string name="brand_note">NEXA  ·  SIGNAL EDITION</string>
+    <string name="dashboard_headline">Every transaction, in focus.</string>
+    <string name="dashboard_intro">Products, people and transactions. Organized for the everyday.</string>
+    <string name="dashboard_section">WORKSPACES   /   SELECT A MODULE</string>
+    <string name="dashboard_summary">AT A GLANCE</string>
+    <string name="dashboard_products_count">%1$d PRODUCTS</string>
+    <string name="dashboard_sales_count">%1$d SALES</string>
+    <string name="dashboard_hint">Offline by design. Entries remain until the app process closes.</string>
+    <string name="dash_products">01   PRODUCTS</string>
+    <string name="dash_customers">02   CUSTOMERS</string>
+    <string name="dash_sale">03   NEW SALE</string>
+    <string name="dash_purchase">04   PURCHASE</string>
+    <string name="dash_reports">05   REPORTS</string>
+    <string name="section_inventory">01  /  CATALOGUE</string>
+    <string name="section_people">02  /  CONTACTS</string>
+    <string name="section_checkout">03  /  CHECKOUT</string>
+    <string name="section_restock">04  /  RESTOCK</string>
+    <string name="section_insights">05  /  INSIGHTS</string>
+    <string name="product_title">Products</string>
+    <string name="product_subtitle">Add items and see your available stock.</string>
+    <string name="customer_title">Customers</string>
+    <string name="customer_subtitle">A simple directory for every transaction.</string>
+    <string name="sale_title">New sale</string>
+    <string name="sale_subtitle">Select an item, apply a discount and complete.</string>
+    <string name="purchase_title">Purchase</string>
+    <string name="purchase_subtitle">Restock products and update their cost.</string>
+    <string name="reports_title">Reports</string>
+    <string name="reports_subtitle">Your sales, purchases and inventory value.</string>
+    <string name="form_section">ENTRY DETAILS</string>
+    <string name="list_products">STOCK REGISTER   ·   HOLD A ROW TO DELETE</string>
+    <string name="list_customers">CUSTOMER LIST   ·   HOLD A ROW TO DIAL</string>
+    <string name="form_product_name">Product name</string>
+    <string name="hint_product_name">e.g. Ceramic coffee cup</string>
+    <string name="form_category">Category</string>
+    <string name="form_sale_price">Sale price (Rs)</string>
+    <string name="hint_sale_price">e.g. 1290.00</string>
+    <string name="form_purchase_price">Purchase price (Rs)</string>
+    <string name="hint_purchase_price">e.g. 900.00</string>
+    <string name="form_quantity">Quantity</string>
+    <string name="hint_quantity">e.g. 12</string>
+    <string name="taxable_item">Taxable item</string>
+    <string name="button_add_product">Add product</string>
+    <string name="button_add_customer">Add customer</string>
+    <string name="button_clear">Reset</string>
+    <string name="button_back">Back to dashboard</string>
+    <string name="form_customer_name">Customer name</string>
+    <string name="hint_customer_name">e.g. Areeba Saleem</string>
+    <string name="form_phone">Phone</string>
+    <string name="hint_phone">e.g. 03001234567</string>
+    <string name="form_address">Address</string>
+    <string name="hint_address">Street, city and delivery details</string>
+    <string name="form_customer_type">Customer type</string>
+    <string name="type_retail">Retail</string>
+    <string name="type_wholesale">Wholesale</string>
+    <string name="form_select_product">Choose product</string>
+    <string name="form_customer">Customer</string>
+    <string name="button_select_customer">Select customer  →</string>
+    <string name="no_customer_selected">Walk-in customer</string>
+    <string name="form_payment">Payment method</string>
+    <string name="payment_cash">Cash</string>
+    <string name="payment_card">Card</string>
+    <string name="payment_credit">Credit</string>
+    <string name="form_discount">Discount</string>
+    <string name="discount_value">%1$d%%</string>
+    <string name="form_unit_price">Unit price</string>
+    <string name="form_payment_status">Payment status</string>
+    <string name="payment_paid">Paid</string>
+    <string name="payment_unpaid">Unpaid</string>
+    <string name="button_complete_sale">Complete sale</string>
+    <string name="button_complete_purchase">Complete purchase</string>
+    <string name="label_total">TOTAL</string>
+    <string name="money_value">Rs %1$,.2f</string>
+    <string name="label_records">ACTIVITY LOG</string>
+    <string name="label_report_type">View report</string>
+    <string name="empty_records">No entries yet. Complete a transaction to see it here.</string>
+    <string name="empty_products">No products yet. Create one in Products first.</string>
+    <string name="error_required">Complete all required fields first.</string>
+    <string name="error_duplicate">That product name already exists.</string>
+    <string name="error_invalid_number">Use valid, non-negative numbers.</string>
+    <string name="error_positive_quantity">Quantity must be greater than zero.</string>
+    <string name="error_missing_product">Add a product before making a transaction.</string>
+    <string name="error_stock">Not enough stock. Available: %1$d</string>
+    <string name="error_missing_customer_phone">Add a phone number to call this customer.</string>
+    <string name="toast_product_added">Product added: %1$s</string>
+    <string name="toast_product_deleted">Removed: %1$s</string>
+    <string name="toast_customer_added">Customer added: %1$s</string>
+    <string name="toast_customer_tapped">Customer: %1$s</string>
+    <string name="toast_sale_complete">Sale recorded. Stock updated.</string>
+    <string name="toast_purchase_complete">Purchase recorded. Stock updated.</string>
+    <string name="toast_customer_selected">Selected: %1$s</string>
+    <string name="no_products_spinner">Choose an item</string>
+    <string name="report_sales">Sales Report</string>
+    <string name="report_purchases">Purchase Report</string>
+    <string name="report_stock">Stock Report</string>
+    <string name="stock_quantity">%1$d in stock</string>
+    <string name="row_price">%1$s · %2$s</string>
+    <string name="row_low_stock">%1$d LEFT  /  LOW STOCK</string>
+    <string name="row_stock">%1$d AVAILABLE</string>
+    <string name="stock_report_row">%1$s · %2$d units · %3$s</string>
+    <string name="row_sale">%1$s | %2$s | %3$d × %4$s | %5$s | %6$s</string>
+    <string name="row_purchase">%1$s | %2$d × %3$s | %4$s | %5$s</string>
+    <string name="date_pattern">dd MMM yyyy, HH:mm</string>
+    <string name="label_recent_total">TRANSACTION TOTAL</string>
+    <string name="label_below_five">Items with fewer than five units are highlighted.</string>
+    <string name="msg_no_dialer">No phone dialer available.</string>
+    <string name="taxable_badge">TAXABLE</string>
+    <string name="form_guide_sale">Discount is calculated from quantity × unit price.</string>
+    <string name="form_guide_purchase">Completing a purchase updates stock and the unit cost.</string>
+    <string-array name="product_categories">
+        <item>Home &amp; Living</item>
+        <item>Groceries</item>
+        <item>Electronics</item>
+        <item>Stationery</item>
+        <item>Personal Care</item>
+    </string-array>
+    <string-array name="payment_methods">
+        <item>Cash</item>
+        <item>Card</item>
+        <item>Credit</item>
+    </string-array>
+    <string-array name="report_types">
+        <item>@string/report_sales</item>
+        <item>@string/report_purchases</item>
+        <item>@string/report_stock</item>
+    </string-array>
+</resources>

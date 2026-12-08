@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/main" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/nexa_background">
+    <LinearLayout android:id="@+id/screenHeader" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentTop="true" android:orientation="vertical">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingStart="@dimen/space_page" android:paddingEnd="@dimen/space_page" android:paddingTop="@dimen/space_xl" android:paddingBottom="@dimen/space_sm">
+            <View android:layout_width="@dimen/space_3xl" android:layout_height="@dimen/line_height" android:background="@color/nexa_copper" android:layout_marginBottom="@dimen/space_sm"/>
+            <TextView android:text="@string/section_restock" style="@style/Text.Nexa.Eyebrow" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+            <TextView android:text="@string/purchase_title" style="@style/Text.Nexa.Title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/space_xs"/>
+            <TextView android:text="@string/purchase_subtitle" style="@style/Text.Nexa.Body" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/space_xs"/>
+        </LinearLayout>
+    </LinearLayout>
+    <RelativeLayout android:id="@+id/bottomPanel" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" android:background="@drawable/bg_sheet" android:padding="@dimen/space_lg" android:elevation="@dimen/space_sm">
+        <TextView android:text="@string/label_recent_total" style="@style/Text.Nexa.Eyebrow" android:id="@+id/tvTotalCaption" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentTop="true"/>
+        <TextView android:id="@+id/tvPurchaseTotal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/tvTotalCaption" android:layout_marginTop="@dimen/space_xs" android:textColor="@color/nexa_primary" android:textSize="@dimen/font_total" android:textStyle="bold" android:contentDescription="@string/label_total"/>
+        <Button android:id="@+id/btnCompletePurchase" style="@style/Widget.Nexa.Action" android:layout_width="match_parent" android:layout_below="@id/tvPurchaseTotal" android:layout_marginTop="@dimen/space_sm" android:text="@string/button_complete_purchase"/>
+    </RelativeLayout>
+    <ScrollView android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/screenHeader" android:layout_above="@id/bottomPanel" android:fillViewport="false">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="@dimen/space_page">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@drawable/bg_card" android:padding="@dimen/space_lg">
+                <TextView android:text="@string/form_section" style="@style/Text.Nexa.Eyebrow" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                <TextView android:text="@string/form_select_product" style="@style/Text.Nexa.Field" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/space_md"/>
+                <Spinner android:id="@+id/spPurchaseProduct" android:layout_width="match_parent" android:layout_height="@dimen/input_height" style="@style/Widget.Nexa.Spinner"/>
+                <TextView android:text="@string/form_quantity" style="@style/Text.Nexa.Field" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/space_md"/>
+                <EditText android:id="@+id/etPurchaseQuantity" style="@style/Widget.Nexa.Edit" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/hint_quantity" android:inputType="number" android:singleLine="true"/>
+                <TextView android:text="@string/form_purchase_price" style="@style/Text.Nexa.Field" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/space_md"/>
+                <EditText android:id="@+id/etPurchasePrice" style="@style/Widget.Nexa.Edit" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/hint_purchase_price" android:inputType="numberDecimal" android:singleLine="true"/>
+                <TextView android:text="@string/form_payment_status" style="@style/Text.Nexa.Field" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/space_md"/>
+                <ToggleButton android:id="@+id/tbPaid" android:layout_width="match_parent" android:layout_height="@dimen/btn_height" android:checked="true" android:textOn="@string/payment_paid" android:textOff="@string/payment_unpaid"/>
+                <TextView android:text="@string/form_guide_purchase" style="@style/Text.Nexa.Body" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/space_md"/>
+            </LinearLayout>
+            <Button android:id="@+id/btnBack" style="@style/Widget.Nexa.Secondary" android:layout_width="match_parent" android:text="@string/button_back" android:layout_marginTop="@dimen/space_sm"/>
+        </LinearLayout>
+    </ScrollView>
+</RelativeLayout>

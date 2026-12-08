@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base styles required by Android dotted-name style inheritance. -->
+    <style name="Text" />
+    <style name="Widget" />
+    <style name="Text.Nexa" />
+    <style name="Widget.Nexa" />
+    <style name="Text.Nexa.Eyebrow">
+        <item name="android:textColor">@color/nexa_accent</item>
+        <item name="android:textSize">@dimen/font_micro</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:letterSpacing">0.12</item>
+    </style>
+    <style name="Text.Nexa.Title">
+        <item name="android:textColor">@color/nexa_text</item>
+        <item name="android:textSize">@dimen/font_heading</item>
+        <item name="android:fontFamily">sans-serif-black</item>
+    </style>
+    <style name="Text.Nexa.Body">
+        <item name="android:textColor">@color/nexa_text_secondary</item>
+        <item name="android:textSize">@dimen/font_small</item>
+        <item name="android:lineSpacingExtra">@dimen/space_xs</item>
+    </style>
+    <style name="Text.Nexa.Field">
+        <item name="android:textColor">@color/nexa_text</item>
+        <item name="android:textSize">@dimen/font_small</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+    <style name="Widget.Nexa.Edit">
+        <item name="android:background">@drawable/bg_field</item>
+        <item name="android:minHeight">@dimen/input_height</item>
+        <item name="android:paddingStart">@dimen/space_md</item>
+        <item name="android:paddingEnd">@dimen/space_md</item>
+        <item name="android:paddingTop">@dimen/space_sm</item>
+        <item name="android:paddingBottom">@dimen/space_sm</item>
+        <item name="android:textColor">@color/nexa_text</item>
+        <item name="android:textColorHint">@color/nexa_text_secondary</item>
+        <item name="android:textSize">@dimen/font_body</item>
+    </style>
+    <style name="Widget.Nexa.Action">
+        <item name="android:backgroundTint">@color/nexa_accent</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textSize">@dimen/font_button</item>
+        <item name="android:layout_height">@dimen/btn_height</item>
+        <item name="android:minHeight">@dimen/btn_height</item>
+        <item name="android:paddingStart">@dimen/space_md</item>
+        <item name="android:paddingEnd">@dimen/space_md</item>
+    </style>
+    <style name="Widget.Nexa.Secondary" parent="Widget.Nexa.Action">
+        <item name="android:backgroundTint">@color/nexa_surface_soft</item>
+        <item name="android:textColor">@color/nexa_primary</item>
+    </style>
+    <style name="Widget.Nexa.Module" parent="Widget.Nexa.Action">
+        <item name="android:backgroundTint">@color/nexa_primary</item>
+        <item name="android:layout_height">@dimen/nav_height</item>
+        <item name="android:minHeight">@dimen/nav_height</item>
+        <item name="android:gravity">center_vertical|start</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:drawablePadding">@dimen/module_icon_gap</item>
+        <item name="android:paddingStart">@dimen/space_lg</item>
+        <item name="android:paddingEnd">@dimen/space_sm</item>
+    </style>
+    <style name="Widget.Nexa.Spinner">
+        <item name="android:background">@drawable/bg_spinner</item>
+        <item name="android:paddingStart">@dimen/space_md</item>
+        <item name="android:paddingEnd">@dimen/space_xl</item>
+        <item name="android:minHeight">@dimen/input_height</item>
+    </style>
+</resources>

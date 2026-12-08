@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/main" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:background="@color/nexa_background">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingStart="@dimen/space_page" android:paddingEnd="@dimen/space_page" android:paddingTop="@dimen/header_top" android:paddingBottom="@dimen/space_sm">
+        <View android:layout_width="@dimen/space_3xl" android:layout_height="@dimen/line_height" android:background="@color/nexa_copper" android:layout_marginBottom="@dimen/space_sm"/>
+        <TextView style="@style/Text.Nexa.Eyebrow" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/section_inventory"/>
+        <TextView style="@style/Text.Nexa.Title" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/product_title" android:layout_marginTop="@dimen/space_xs"/>
+        <TextView style="@style/Text.Nexa.Body" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/product_subtitle" android:layout_marginTop="@dimen/space_xs"/>
+    </LinearLayout>
+    <ScrollView android:layout_width="match_parent" android:layout_height="@dimen/space_zero" android:layout_weight="1" android:fillViewport="false">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/space_page" android:paddingEnd="@dimen/space_page" android:paddingTop="@dimen/space_sm" android:paddingBottom="@dimen/space_page" android:orientation="vertical">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@drawable/bg_card" android:padding="@dimen/space_lg">
+                <TextView style="@style/Text.Nexa.Eyebrow" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/form_section" android:layout_marginBottom="@dimen/space_md"/>
+                <TextView style="@style/Text.Nexa.Field" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/form_product_name" android:layout_marginBottom="@dimen/space_xs"/>
+                <EditText android:id="@+id/etProductName" style="@style/Widget.Nexa.Edit" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/hint_product_name" android:inputType="textCapWords" android:singleLine="true"/>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:baselineAligned="false" android:layout_marginTop="@dimen/space_md">
+                    <LinearLayout android:layout_width="@dimen/space_zero" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                        <TextView style="@style/Text.Nexa.Field" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/form_sale_price" android:layout_marginBottom="@dimen/space_xs"/>
+                        <EditText android:id="@+id/etSalePrice" style="@style/Widget.Nexa.Edit" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/hint_sale_price" android:inputType="numberDecimal" android:singleLine="true"/>
+                    </LinearLayout>
+                    <LinearLayout android:layout_width="@dimen/space_zero" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:layout_marginStart="@dimen/form_row_gap">
+                        <TextView style="@style/Text.Nexa.Field" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/form_purchase_price" android:layout_marginBottom="@dimen/space_xs"/>
+                        <EditText android:id="@+id/etPurchasePrice" style="@style/Widget.Nexa.Edit" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/hint_purchase_price" android:inputType="numberDecimal" android:singleLine="true"/>
+                    </LinearLayout>
+                </LinearLayout>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:baselineAligned="false" android:layout_marginTop="@dimen/space_md">
+                    <LinearLayout android:layout_width="@dimen/space_zero" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                        <TextView style="@style/Text.Nexa.Field" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/form_quantity" android:layout_marginBottom="@dimen/space_xs"/>
+                        <EditText android:id="@+id/etQuantity" style="@style/Widget.Nexa.Edit" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/hint_quantity" android:inputType="number" android:singleLine="true"/>
+                    </LinearLayout>
+                    <LinearLayout android:layout_width="@dimen/space_zero" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="@dimen/form_row_gap" android:orientation="vertical">
+                        <TextView style="@style/Text.Nexa.Field" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/form_category" android:layout_marginBottom="@dimen/space_xs"/>
+                        <Spinner android:id="@+id/spCategory" style="@style/Widget.Nexa.Spinner" android:layout_width="match_parent" android:layout_height="@dimen/input_height" android:entries="@array/product_categories"/>
+                    </LinearLayout>
+                </LinearLayout>
+                <CheckBox android:id="@+id/cbTaxable" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/space_sm" android:buttonTint="@color/nexa_accent" android:text="@string/taxable_item" android:textColor="@color/nexa_text"/>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:baselineAligned="false" android:layout_marginTop="@dimen/space_md">
+                    <Button android:id="@+id/btnAddProduct" style="@style/Widget.Nexa.Action" android:layout_width="@dimen/space_zero" android:layout_weight="2" android:layout_marginEnd="@dimen/space_sm" android:text="@string/button_add_product"/>
+                    <Button android:id="@+id/btnClear" style="@style/Widget.Nexa.Secondary" android:layout_width="@dimen/space_zero" android:layout_weight="1" android:text="@string/button_clear"/>
+                </LinearLayout>
+            </LinearLayout>
+            <TextView style="@style/Text.Nexa.Eyebrow" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/list_products" android:layout_marginTop="@dimen/space_xl" android:layout_marginBottom="@dimen/space_sm"/>
+            <EditText android:id="@+id/etSearch" style="@style/Widget.Nexa.Edit" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/hint_search" android:inputType="text" android:singleLine="true" android:layout_marginBottom="@dimen/space_sm"/>
+            <ListView android:id="@+id/listProducts" android:layout_width="match_parent" android:layout_height="@dimen/list_height" android:divider="@color/nexa_divider" android:dividerHeight="@dimen/separator_height" android:background="@drawable/bg_card" android:padding="@dimen/space_xs" android:clipToPadding="false" android:cacheColorHint="@android:color/transparent" android:nestedScrollingEnabled="true"/>
+            <TextView style="@style/Text.Nexa.Body" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/label_below_five" android:layout_marginTop="@dimen/space_sm"/>
+        </LinearLayout>
+    </ScrollView>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/space_page" android:paddingEnd="@dimen/space_page" android:paddingBottom="@dimen/space_sm">
+        <Button android:id="@+id/btnBack" style="@style/Widget.Nexa.Secondary" android:layout_width="match_parent" android:text="@string/button_back"/>
+    </LinearLayout>
+</LinearLayout>

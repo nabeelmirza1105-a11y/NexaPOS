@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<resources>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+    <color name="nexa_primary">#FF18243B</color>
+    <color name="nexa_primary_light">#FF2B3B62</color>
+    <color name="nexa_accent">#FF3F58D9</color>
+    <color name="nexa_accent_light">#FFE8EDFF</color>
+    <color name="nexa_success">#FF167E6B</color>
+    <color name="nexa_warning">#FFD14958</color>
+    <color name="nexa_background">#FFF5F6FA</color>
+    <color name="nexa_surface">#FFFFFFFF</color>
+    <color name="nexa_surface_soft">#FFEAF0FA</color>
+    <color name="nexa_text">#FF18243B</color>
+    <color name="nexa_text_secondary">#FF64748A</color>
+    <color name="nexa_border">#FFDCE3EE</color>
+    <color name="nexa_divider">#FFE9EDF4</color>
+    <color name="nexa_copper">#FFF4B784</color>
+    <color name="nexa_on_dark">#FFC7D3EB</color>
+    <color name="nexa_dark_chip">#FF33436B</color>
+    <color name="nexa_warning_light">#FFFFECF0</color>
+    <color name="nexa_transparent">#00000000</color>
+</resources>
